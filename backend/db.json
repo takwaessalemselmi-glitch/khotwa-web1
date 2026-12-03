@@ -1,0 +1,2492 @@
+{
+ "users": [],
+ "progress": [],
+ "favorites": [],
+ "checklists": [
+  {
+   "id": 1,
+   "icon": "🪪",
+   "lang": "ar",
+   "title": "تبديل بطاقة التعريف من تلميذ إلى طالب",
+   "heading": "تبديل بطاقة التعريف من تلميذ إلى طالب 🪪",
+   "subtitle": "تحديث الوضعية المهنية لدخول الجامعة.",
+   "intro": "كي تدخل للجامعة، يلزمك تحيّن وضعيتك المهنية في بطاقة التعريف الوطنية.",
+   "steps": [
+    "مضمون ولادة حديث، ما فاتوش 3 أشهر.",
+    "نسخة من بطاقة التعريف الوطنية القديمة مع الأصل.",
+    "3 تصاور شمسية بخلفية بيضاء أو فاتحة.",
+    "شهادة ترسيم جامعي تثبت إنك طالب.",
+    "مطلب تغيير المعطيات المهنية.",
+    "وصل خلاص معلوم الطابع الجبائي."
+   ],
+   "infos": [
+    {
+     "label": "وين تمشي؟",
+     "text": "مركز الأمن أو الحرس الوطني المختص ترابيا."
+    },
+    {
+     "label": "قداش تكلف؟",
+     "text": "3 دنانير إذا البطاقة في حالة جيدة، 25 دينار إذا متضررة."
+    }
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "srcLabel": "إدارتي - تجديد بطاقة التعريف",
+   "verified": null
+  },
+  {
+   "id": 2,
+   "icon": "✈️",
+   "lang": "ar",
+   "title": "كيفاش تعمل Passeport وإنت طالب؟",
+   "heading": "كيفاش تعمل Passeport وإنت طالب؟ ✈️",
+   "subtitle": "تحضير ملف جواز السفر للسفر أو التربص.",
+   "intro": "تحب تسافر، تعمل Stage، ولا تخطط تقضي عطلة خارج تونس؟",
+   "steps": [
+    "استمارة مطلب جواز سفر معمرة وممضاة.",
+    "نسخة من بطاقة التعريف الوطنية مع تقديم الأصل.",
+    "4 تصاور شمسية بخلفية بيضاء.",
+    "شهادة ترسيم جامعي أو شهادة حضور.",
+    "وصل خلاص معلوم الطابع الجبائي."
+   ],
+   "infos": [
+    {
+     "label": "وين تمشي؟",
+     "text": "مركز الأمن أو الحرس الوطني المختص ترابيا."
+    },
+    {
+     "label": "قداش تكلف؟",
+     "text": "20 دينار (معلوم الطابع الجبائي للطلبة)."
+    }
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "srcLabel": "وزارة الداخلية - إجراءات جواز السفر",
+   "verified": null
+  },
+  {
+   "id": 3,
+   "icon": "💳",
+   "lang": "ar",
+   "title": "Carte Technologique Internationale (CTI)",
+   "heading": "Carte Technologique Internationale 💳",
+   "subtitle": "كيفاش تعملها كطالب؟ (1000 DT/سنة)",
+   "intro": "تحب تخلّص abonnement متاع logiciels ولا خدمات أجنبية عبر الإنترنت؟",
+   "steps": [
+    "نسخة مطابقة للأصل من شهادة الباكالوريا.",
+    "نسخة من بطاقة التعريف الوطنية.",
+    "حساب بريدي جاري CCP فعّال.",
+    "مطلب الحصول على البطاقة تعمّرو في مكتب البريد."
+   ],
+   "infos": [
+    {
+     "label": "وين تمشي؟",
+     "text": "في مكتب بريد يوفر خدمة CTI."
+    },
+    {
+     "label": "الحد الأقصى",
+     "text": "1000 DT / سنة."
+    }
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "srcLabel": "إدارتي - الحصول على CTI عبر البريد التونسي",
+   "verified": null
+  },
+  {
+   "id": 4,
+   "icon": "🎓",
+   "lang": "ar",
+   "title": "أول عام Fac؟ أوراق المنحة الجامعية",
+   "heading": "أول عام Fac؟ أوراق المنحة الجامعية 🎓",
+   "subtitle": "تقديم مطلب للحصول على المنحة الجامعية.",
+   "intro": "تنجم تقدّم مطلب للحصول على المنحة الجامعية حسب شروط الاستحقاق.",
+   "steps": [
+    "نسخة من مطلب الترشح الإلكتروني.",
+    "نسخة من بطاقة التعريف الوطنية.",
+    "نسخة مطابقة للأصل من شهادة الترسيم النهائي.",
+    "مضمون ولادة.",
+    "التصاريح السنوية بالدخل للأب والأم.",
+    "شهادة عدم الانخراط بالصناديق الاجتماعية.",
+    "التزام الولي ممضى."
+   ],
+   "infos": [
+    {
+     "label": "وين تمشي؟",
+     "text": "ديوان الخدمات الجامعية للشمال (OOUN)."
+    }
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "srcLabel": "قائمة وثائق المنحة للطلبة الجدد",
+   "verified": null
+  },
+  {
+   "id": 5,
+   "icon": "🏠",
+   "lang": "ar",
+   "title": "المبيت الجامعي (OOUS)",
+   "heading": "المبيت الجامعي (OOUS)",
+   "subtitle": "التسجيل في المبيت الجامعي.",
+   "intro": "حضّر ملف المبيت خطوة خطوة.",
+   "steps": [
+    "اعمل حساب في oous.tn",
+    "شهادة إقامة",
+    "اختار الرغبات متاعك للمبيت"
+   ],
+   "infos": [],
+   "unit": "خطوات",
+   "src": "https://lien-officiel-a-ajouter",
+   "srcLabel": "المصدر الرسمي",
+   "verified": "2026-11-10"
+  },
+  {
+   "id": 6,
+   "icon": "📒",
+   "lang": "ar",
+   "title": "الدفتر الأبيض (Carnet blanc)",
+   "heading": "الدفتر الأبيض (Carnet blanc)",
+   "subtitle": "مساعدة اجتماعية للطلبة المستحقين.",
+   "intro": "ثبّت كان تستحقها وحضّر الطلب متاعك.",
+   "steps": [
+    "ثبّت كان تستحق المساعدة",
+    "حضّر الوثائق المثبتة",
+    "قدّم الطلب"
+   ],
+   "infos": [],
+   "unit": "خطوات",
+   "src": "https://lien-officiel-a-ajouter",
+   "srcLabel": "المصدر الرسمي",
+   "verified": "2026-11-10"
+  }
+ ],
+ "news": [
+  {
+   "id": 1,
+   "cat": "etranger",
+   "title": "منحة تفوّق لماستر في أوروبا (مثال)",
+   "org": "برنامج المنح الدولية",
+   "deadline": "2026-12-15",
+   "summary": "تغطية المصاريف ومنحة شهرية لماستر في الخارج.",
+   "docs": [
+    "كشوفات النقاط",
+    "رسالة تحفيزية",
+    "شهادة في اللغة"
+   ],
+   "levels": [
+    "bac",
+    "prepa",
+    "licence"
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "verified": "2026-11-10"
+  },
+  {
+   "id": 2,
+   "cat": "etranger",
+   "title": "تبادل جامعي لسداسي واحد (مثال)",
+   "org": "العلاقات الدولية في جامعتك",
+   "deadline": "2027-02-28",
+   "summary": "سداسي في جامعة شريكة مع معادلة الأرصدة.",
+   "docs": [
+    "كشوفات النقاط",
+    "مشروع الدراسة"
+   ],
+   "levels": [
+    "prepa",
+    "licence"
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "verified": "2026-11-10"
+  },
+  {
+   "id": 3,
+   "cat": "ingenieur",
+   "title": "مناظرة على الملف : من الإجازة لدورة مهندس (مثال)",
+   "org": "مدرسة مهندسين",
+   "deadline": "2026-12-20",
+   "summary": "الدخول لدورة مهندس لأصحاب الإجازة.",
+   "docs": [
+    "كشوفات النقاط",
+    "CV",
+    "نسخة من بطاقة التعريف"
+   ],
+   "levels": [
+    "licence"
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "verified": "2026-11-10"
+  },
+  {
+   "id": 4,
+   "cat": "ingenieur",
+   "title": "جسر من الإجازة للهندسة في الإعلامية (مثال)",
+   "org": "مدرسة مهندسين",
+   "deadline": "2027-01-31",
+   "summary": "سنة تأهيلية وبعدها الدخول لدورة مهندس.",
+   "docs": [
+    "شهادة الإجازة",
+    "رسالة تحفيزية"
+   ],
+   "levels": [
+    "licence"
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "verified": "2026-11-10"
+  },
+  {
+   "id": 5,
+   "cat": "securite",
+   "title": "مناظرة انتداب أعوان الحرس الوطني (مثال)",
+   "org": "وزارة الداخلية",
+   "deadline": "2027-01-10",
+   "summary": "انتداب بمناظرة عمومية مع اختبارات كتابية وبدنية.",
+   "docs": [
+    "نسخة من بطاقة التعريف",
+    "مضمون ولادة",
+    "شهادة طبية"
+   ],
+   "levels": [
+    "bac",
+    "licence"
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "verified": "2026-11-10"
+  },
+  {
+   "id": 6,
+   "cat": "securite",
+   "title": "مناظرة الشرطة Chorta (مثال)",
+   "org": "وزارة الداخلية",
+   "deadline": "2026-12-28",
+   "summary": "تسجيل في الأنترنت وبعدها اختبارات الانتقاء.",
+   "docs": [
+    "نسخة من بطاقة التعريف",
+    "الشهادة",
+    "صور شمسية"
+   ],
+   "levels": [
+    "bac",
+    "licence"
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "verified": "2026-11-10"
+  },
+  {
+   "id": 7,
+   "cat": "securite",
+   "title": "مناظرة الديوانة (مثال)",
+   "org": "الإدارة العامة للديوانة",
+   "deadline": "2026-10-30",
+   "summary": "مناظرة تسكّرت، حطيناها باش تشوف كيفاش تظهر حالة «تسكّرت».",
+   "docs": [
+    "نسخة من بطاقة التعريف",
+    "الشهادة"
+   ],
+   "levels": [
+    "bac",
+    "licence"
+   ],
+   "src": "https://lien-officiel-a-ajouter",
+   "verified": "2026-11-10"
+  }
+ ],
+ "tips": [
+  {
+   "id": 1,
+   "cat": "Budget",
+   "emoji": "💸",
+   "lang": "ar",
+   "title": "كيفاش ما تصرفش مصروف شهر كامل في جمعة وحدة؟",
+   "body": [
+    "نهار الاثنين تحس روحك مليونير، ونهار الجمعة تولّي تحسب في الدنانير باش تشري قهوة؟ Welcome to student life! 😂",
+    "أول ما يوصلك المصروف، تبدأ الأحلام: قهوة مع أصحابك، شوية shopping، commande، sortie في الويكاند... وتقول في بالك: \"مازال الشهر طويل، عندي برشا فلوس!\"",
+    "أما المفاجأة؟ بعد 5 أيام، تفتح portefeuille تلقى فيه 3 دنانير وbon courage حتى لآخر الشهر. 💀",
+    "## 1. قبل ما تصرف، اعرف قداش عندك",
+    "أول خطوة هي تعرف الميزانية الحقيقية متاعك. قداش لازمك transport؟ قداش للماكلة؟ خاطر الـ300 دينار موش الكل فلوس تنجم تصرفهم على كيفك!",
+    "## 2. قاعدة الـ50/30/20... بنسخة étudiant",
+    "تنجم تقسّم مصروفك: 50% للحاجات الأساسية، 30% للمصاريف الشخصية، و20% للطوارئ.",
+    "## 3. احذر من مصاريف \"كان دينار ولا زوز\"",
+    "أخطر حاجة في الميزانية هي المصاريف الصغيرة! قهوة بـ3 دنانير، snack بـ4 دنانير... كي تجمعهم تلقى روحك صرفت برشا."
+   ]
+  },
+  {
+   "id": 2,
+   "cat": "Survie",
+   "emoji": "😭",
+   "lang": "ar",
+   "title": "كيفاش عديت جمعة كاملة بـ10 دنانير؟",
+   "body": [
+    "10 دنانير، 7 أيام، وطالب جامعي... هل هي مهمة مستحيلة ولا نجموا ننجحو فيها؟",
+    "تخيّل تفيق نهار الاثنين، تفتح portefeuille وتلقى كان ورقة 10 دنانير. الشهر مازال ما كملش، والمصروف الجاي بعيد. Panic mode activated. 💀",
+    "## الاثنين: أول خطوة، نعمل Plan",
+    "قبل ما نشري أي حاجة، لازم نعرف شنوّة موجود عندي في الدار. خبز؟ موجود. مقرونة؟ موجودة. أول قاعدة: ما تشريش حاجة عندك منها أصلاً.",
+    "## الثلاثاء: Goodbye livraison!",
+    "أكبر عدو للميزانية هو الأكل الجاهز. بدل ما تشري sandwich كل نهار، حضّر حاجة بسيطة من الدار.",
+    "## الأربعاء: اكتشفت قيمة الدينار!",
+    "كي تكون ميزانيتك محدودة، تولّي تفكّر مرتين قبل كل achat. هل نحتاج الحاجة هاذي؟ هل نجم نستنى؟"
+   ]
+  },
+  {
+   "id": 3,
+   "cat": "Bons Plans",
+   "emoji": "🎟️",
+   "lang": "ar",
+   "title": "Carte étudiant: juste un outil باش تسطّر بيها ولا عندها قيمة أكبر؟",
+   "body": [
+    "تخرجها وقت inscription، تستعملها في الجامعة، وبعد تحطّها في portefeuille وتنسى وجودها... أما تعرف اللي Carte étudiant تنجم تكون أكثر من مجرد بطاقة؟ 👀",
+    "## 1. Réductions؟ إي، اسأل قبل ما تخلّص!",
+    "بعض المؤسسات والمحلات تقدّم تخفيضات للطلبة. تنجم تسأل في المكتبات، قاعات الرياضة، ودور السينما.",
+    "## 2. Transport: ما تخلّصش أكثر من اللازم!",
+    "حسب نظام النقل، بطاقة الطالب تنجم تعاونك في الحصول على اشتراك. تثبت من الشروط قبل ما تشري اشتراك عادي.",
+    "## 3. ثقافة وترفيه بأسعار الطلبة",
+    "طالب وما عندكش Budget كبير؟ فتّش على Tarifs étudiants أو Journées portes ouvertes في الفضاءات الثقافية."
+   ]
+  },
+  {
+   "id": 4,
+   "cat": "التحضيرية",
+   "emoji": "🍅",
+   "lang": "ar",
+   "title": "طريقة Pomodoro",
+   "body": [
+    "25 دقيقة خدمة و5 دقايق راحة. بعد 4 دورات خذ راحة طويلة."
+   ]
+  },
+  {
+   "id": 5,
+   "cat": "التحضيرية",
+   "emoji": "🧘",
+   "lang": "ar",
+   "title": "كيفاش تقلل التوتر قبل المناظرة",
+   "body": [
+    "اعمل التنفس المنتظم : شهيق 5 ثواني وزفير 5 ثواني، لمدة 5 دقايق."
+   ]
+  },
+  {
+   "id": 6,
+   "cat": "الباك",
+   "emoji": "🧭",
+   "lang": "ar",
+   "title": "رتّب رغباتك في التوجيه",
+   "body": [
+    "رتّب اختياراتك من الأحب للأضمن، وشوف سكورات السنوات اللي فاتت."
+   ]
+  },
+  {
+   "id": 7,
+   "cat": "الباك",
+   "emoji": "🎯",
+   "lang": "ar",
+   "title": "ما تقررش وإنت تحت الضغط",
+   "body": [
+    "كلّم مستشار توجيه قبل ما تثبّت رغباتك، موش برك الأهل والصحاب."
+   ]
+  },
+  {
+   "id": 8,
+   "cat": "الإجازة",
+   "emoji": "📁",
+   "lang": "ar",
+   "title": "حضّر ملف المناظرة",
+   "body": [
+    "اجمع كشوفات النقاط، الـCV والرسالة التحفيزية قبل ما يتحلّ التسجيل."
+   ]
+  },
+  {
+   "id": 9,
+   "cat": "الراحة",
+   "emoji": "😴",
+   "lang": "ar",
+   "title": "نعس قبل ما تزيد تقرا",
+   "body": [
+    "نوم منتظم يقوّي الذاكرة أكثر من ساعة مراجعة زايدة."
+   ]
+  }
+ ],
+ "mbtiTypes": [
+  {
+   "id": "INTJ",
+   "name": "الإستراتيجي",
+   "jobs": "مهندس برمجيات، باحث، مصمم أنظمة"
+  },
+  {
+   "id": "INTP",
+   "name": "المفكّر",
+   "jobs": "عالم بيانات، باحث، مطوّر"
+  },
+  {
+   "id": "ENTJ",
+   "name": "القائد",
+   "jobs": "مدير، محامي أعمال، صاحب مشروع"
+  },
+  {
+   "id": "ENTP",
+   "name": "المبتكر",
+   "jobs": "صاحب مشروع، مستشار، مهندس منتوج"
+  },
+  {
+   "id": "INFJ",
+   "name": "المرشد",
+   "jobs": "أخصائي نفساني، أستاذ، مرشد اجتماعي"
+  },
+  {
+   "id": "INFP",
+   "name": "المثالي",
+   "jobs": "كاتب، مصمم، أخصائي نفساني"
+  },
+  {
+   "id": "ENFJ",
+   "name": "المربّي",
+   "jobs": "أستاذ، موارد بشرية، مدرّب (coach)"
+  },
+  {
+   "id": "ENFP",
+   "name": "الملهِم",
+   "jobs": "اتصال، تسويق، صحافة"
+  },
+  {
+   "id": "ISTJ",
+   "name": "المنظّم",
+   "jobs": "محاسب، مهندس مدني، رجل قانون"
+  },
+  {
+   "id": "ISFJ",
+   "name": "الحامي",
+   "jobs": "ممرض، صيدلي، أستاذ"
+  },
+  {
+   "id": "ESTJ",
+   "name": "المسيّر",
+   "jobs": "مسيّر، إداري، ضابط"
+  },
+  {
+   "id": "ESFJ",
+   "name": "الداعم",
+   "jobs": "طبيب، ممرض، موارد بشرية"
+  },
+  {
+   "id": "ISTP",
+   "name": "الحرفي",
+   "jobs": "مهندس ميكانيك، تقني، طيار"
+  },
+  {
+   "id": "ISFP",
+   "name": "الفنان",
+   "jobs": "مصمم، مهندس ديكور، طبيب بيطري"
+  },
+  {
+   "id": "ESTP",
+   "name": "الحيوي",
+   "jobs": "تاجر، صاحب مشروع، قوات الأمن"
+  },
+  {
+   "id": "ESFP",
+   "name": "المنشّط",
+   "jobs": "تنشيط، تنظيم تظاهرات، سياحة"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "mbti",
+   "title": "اختبار الشخصية",
+   "questions": [
+    [
+     "في السهرية…",
+     "نحكي مع برشا ناس|E",
+     "نبقى مع شوية ناس قريبين مني|I"
+    ],
+    [
+     "باش نشحن طاقتي…",
+     "نخرج ونشوف ناس|E",
+     "نقعد وحدي|I"
+    ],
+    [
+     "نفضّل…",
+     "الحقايق الملموسة|S",
+     "الأفكار والإمكانيات|N"
+    ],
+    [
+     "نفضّل التعليمات…",
+     "واضحة ومضبوطة|S",
+     "مفتوحة للتأويل|N"
+    ],
+    [
+     "نقرّر خاصة…",
+     "بالمنطق والموضوعية|T",
+     "على حسب قيمي وتأثير قراري على الناس|F"
+    ],
+    [
+     "كي يصير خلاف…",
+     "نلوّج على اللي هو الصحيح|T",
+     "نلوّج على الوفاق|F"
+    ],
+    [
+     "التنظيم متاعي…",
+     "برنامج مضبوط|J",
+     "نتأقلم على حسب الظروف|P"
+    ],
+    [
+     "كي يقرب الأجل…",
+     "نكمّل بكري|J",
+     "نخدم أحسن في آخر لحظة|P"
+    ]
+   ]
+  },
+  {
+   "id": "bac",
+   "title": "أي الشعب تلائمك؟ (20 سؤال)",
+   "domains": {
+    "inf": "الإعلامية والرقمنة",
+    "ing": "الهندسة (مدنية، ميكانيكية، كهربائية)",
+    "san": "الطب والصحة",
+    "sci": "العلوم الأساسية",
+    "ges": "التصرف والاقتصاد",
+    "dro": "الحقوق والعلوم السياسية",
+    "let": "الآداب واللغات والاتصال",
+    "art": "العمارة والفنون والتصميم",
+    "ens": "التربية والعلوم الاجتماعية"
+   },
+   "questions": [
+    [
+     "في الويكاند الفارغ، تحب…",
+     "تبني ولا تبرمج مشروع|inf+ing",
+     "تعاون واحد|san+ens",
+     "ترسم ولا تكتب|art+let"
+    ],
+    [
+     "المادة المفضلة عندك…",
+     "الرياضيات والفيزياء|sci+ing",
+     "علوم الحياة والأرض|san+sci",
+     "الاقتصاد ولا التاريخ|ges+dro"
+    ],
+    [
+     "في المجموعة، إنت اللي…",
+     "ينظّم ويسيّر|ges",
+     "يشرح للآخرين|ens",
+     "يلقى الحل التقني|ing+inf"
+    ],
+    [
+     "تتخيّل روحك تخدم…",
+     "في مخبر|sci",
+     "في سبيطار|san",
+     "في ورشة ولا مكتب دراسات|ing"
+    ],
+    [
+     "اللي يحمّسك…",
+     "تفهم كيفاش تخدم الأشياء|sci+inf",
+     "تدافع على الحق|dro",
+     "تخلق حاجة زينة|art"
+    ],
+    [
+     "قدّام مشكل، إنت…",
+     "ترسم شيما ولا خوارزمية|inf+ing",
+     "تلوّج على القوانين|dro+ges",
+     "تسمع للناس المعنيين|san+ens"
+    ],
+    [
+     "من بين المهن هاذي، الأحلى…",
+     "مهندس|ing",
+     "أستاذ|ens",
+     "باحث|sci"
+    ],
+    [
+     "الأرقام بالنسبة ليك…",
+     "متعة|inf+ges+sci",
+     "أداة|ing",
+     "نفضّل الكلمات عليها|let+dro"
+    ],
+    [
+     "تكون مرتاح أكثر كي…",
+     "تحكي قدّام الناس|dro+ens",
+     "تخدم وحدك على مشروع|inf+sci",
+     "تخدم بيديك|ing+art"
+    ],
+    [
+     "ريبورتاج يشدّك كان يحكي على…",
+     "التكنولوجيا الجديدة|inf+ing",
+     "الصحة وجسم الإنسان|san",
+     "الاقتصاد والمؤسسات|ges"
+    ],
+    [
+     "اللغات والثقافة بالنسبة ليك…",
+     "شغف|let+art",
+     "أداة خدمة|ges+dro",
+     "موش أولويتي|sci+ing"
+    ],
+    [
+     "في القسم، تحب…",
+     "التجارب والـTP|sci+san",
+     "المناقشات والعروض|dro+let",
+     "تمارين المنطق|inf+ing"
+    ],
+    [
+     "حلمك…",
+     "تعمل مشروعك الخاص|ges",
+     "تخترع حاجة جديدة|ing+sci",
+     "تبدّل المجتمع|dro+ens"
+    ],
+    [
+     "تحس روحك جاهز باش…",
+     "تاخذ قرارات مصيرية|san",
+     "تسيّر ميزانيات|ges",
+     "تصلّح أعطاب معقدة|ing+inf"
+    ],
+    [
+     "تشدّك…",
+     "البناءات والمدن|ing+art",
+     "الكمبيوتر والذكاء الاصطناعي|inf",
+     "الناس وتصرفاتهم|ens+san"
+    ],
+    [
+     "أسلوب الخدمة متاعك…",
+     "روتين واضح|ges+dro",
+     "تحديات جديدة|inf+sci",
+     "إبداع حر|art+let"
+    ],
+    [
+     "في المستقبل، تحب…",
+     "الاستقرار في الوظيفة العمومية|dro+ens",
+     "مرتب كبير في التكنولوجيا ولا المالية|inf+ges",
+     "فايدة للمجتمع|san+ens"
+    ],
+    [
+     "نهارك المثالي…",
+     "في الميدان|ing+san",
+     "في المكتب|ges+inf",
+     "في قسم ولا ورشة|ens+art"
+    ],
+    [
+     "تحب تفهم…",
+     "الكائنات الحية|san+sci",
+     "القوانين|dro",
+     "الأسواق|ges"
+    ],
+    [
+     "النجاح بالنسبة ليك…",
+     "تولّي خبير تقني معروف|ing+inf+sci",
+     "تساعد الناس|san+ens",
+     "تسيّر وتقنع|ges+dro+let"
+    ]
+   ]
+  },
+  {
+   "id": "prepa",
+   "title": "شنوة نوع المهندس اللي يلائمك؟ (10 أسئلة)",
+   "domains": {
+    "inf": "هندسة الإعلامية والبيانات",
+    "civ": "الهندسة المدنية",
+    "ele": "الهندسة الكهربائية والاتصالات",
+    "mec": "الهندسة الميكانيكية",
+    "ind": "الهندسة الصناعية",
+    "bio": "الهندسة الكيميائية والبيولوجية"
+   },
+   "questions": [
+    [
+     "المشروع المفضل عندك…",
+     "تطبيق ولا ذكاء اصطناعي|inf",
+     "جسر ولا سدّ|civ",
+     "موتور ولا روبو|mec"
+    ],
+    [
+     "تفضّل…",
+     "دارة كهربائية ولا شبكة اتصالات|ele",
+     "تنظّم مصنع|ind",
+     "عملية كيميائية ولا دواء|bio"
+    ],
+    [
+     "في الـTP، تفضّل…",
+     "البرمجة|inf",
+     "الإلكترونيك|ele",
+     "المواد والميكانيك|mec"
+    ],
+    [
+     "تتخيّل روحك أكثر…",
+     "في ورشة بناء|civ",
+     "في سلسلة إنتاج|ind",
+     "في مخبر|bio"
+    ],
+    [
+     "الرياضيات اللي تعجبك…",
+     "الخوارزميات والاحتمالات|inf+ind",
+     "الإشارات والأمواج|ele",
+     "ميكانيك الهياكل|civ+mec"
+    ],
+    [
+     "بعد الدبلوم…",
+     "ستارت أب تكنولوجية|inf+ele",
+     "شركة صناعية كبيرة|ind+mec",
+     "مكتب دراسات|civ"
+    ],
+    [
+     "تشدّك…",
+     "البيانات والذكاء الاصطناعي|inf+ind",
+     "الطاقات المتجددة|ele+mec",
+     "البيئة والماء|bio+civ"
+    ],
+    [
+     "تحب تحسّن…",
+     "عملية إنتاج|ind",
+     "كود|inf",
+     "مادة ولا منتوج|bio+mec"
+    ],
+    [
+     "بيئة الخدمة المثالية…",
+     "قدّام الكمبيوتر|inf+ele",
+     "في الميدان|civ+mec",
+     "في ورشة ولا مخبر|bio+ind"
+    ],
+    [
+     "أولويتك في الكاريار…",
+     "تولّي مسؤول وتسيّر|ind",
+     "خبرة تقنية دقيقة|inf+ele",
+     "تبني بنية تحتية|civ"
+    ]
+   ]
+  }
+ ],
+ "formations": [
+  {
+   "id": "10301",
+   "inst": "IHEC Carthage",
+   "nom": "الإجازة في علوم التصرف",
+   "domain": "ges",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "lettres": {
+     "t": "FG",
+     "ex": {},
+     "score": 116.51
+    },
+    "mathematiques": {
+     "t": "FG",
+     "ex": {},
+     "score": 156.92
+    },
+    "sciences-experimentales": {
+     "t": "FG",
+     "ex": {},
+     "score": 151.14
+    },
+    "economie-gestion": {
+     "t": "FG",
+     "ex": {},
+     "score": 142.34
+    },
+    "sciences-techniques": {
+     "t": "FG",
+     "ex": {},
+     "score": 149.13
+    },
+    "sciences-informatique": {
+     "t": "FG",
+     "ex": {},
+     "score": 141.78
+    }
+   }
+  },
+  {
+   "id": "10306",
+   "inst": "FSEG Tunis",
+   "nom": "الإجازة في علوم التصرف",
+   "domain": "ges",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG",
+     "ex": {},
+     "score": 131.59
+    },
+    "sciences-experimentales": {
+     "t": "FG",
+     "ex": {},
+     "score": 125.09
+    },
+    "economie-gestion": {
+     "t": "FG",
+     "ex": {},
+     "score": 114.66
+    },
+    "sciences-techniques": {
+     "t": "FG",
+     "ex": {},
+     "score": 124.21
+    },
+    "sciences-informatique": {
+     "t": "FG",
+     "ex": {},
+     "score": 124.66
+    }
+   }
+  },
+  {
+   "id": "10308",
+   "inst": "IHEC Carthage",
+   "nom": "الإجازة في المحاسبة",
+   "domain": "ges",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG",
+     "ex": {},
+     "score": 134.91
+    },
+    "sciences-experimentales": {
+     "t": "FG",
+     "ex": {},
+     "score": 126.25
+    },
+    "economie-gestion": {
+     "t": "FG",
+     "ex": {},
+     "score": 123.7
+    },
+    "sciences-techniques": {
+     "t": "FG",
+     "ex": {},
+     "score": 125.25
+    },
+    "sciences-informatique": {
+     "t": "FG",
+     "ex": {},
+     "score": 123.38
+    }
+   }
+  },
+  {
+   "id": "10309",
+   "inst": "IHEC Carthage",
+   "nom": "الإجازة في إعلامية التصرف",
+   "domain": "ges",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG",
+     "ex": {},
+     "score": 147.82
+    },
+    "sciences-experimentales": {
+     "t": "FG",
+     "ex": {},
+     "score": 143.47
+    },
+    "economie-gestion": {
+     "t": "FG",
+     "ex": {},
+     "score": 138.94
+    },
+    "sciences-techniques": {
+     "t": "FG",
+     "ex": {},
+     "score": 140.42
+    },
+    "sciences-informatique": {
+     "t": "FG",
+     "ex": {},
+     "score": 136.47
+    }
+   }
+  },
+  {
+   "id": "10801",
+   "inst": "Fac. Médecine Tunis",
+   "nom": "الطب",
+   "domain": "san",
+   "gov": "tunis",
+   "geo": false,
+   "by": {
+    "mathematiques": {
+     "t": "FG + 0.5×M + 0.5×SP + 0.5×SVT + 0.5×F + 0.5×Ang",
+     "ex": {
+      "M": 0.5,
+      "SP": 0.5,
+      "SVT": 0.5,
+      "F": 0.5,
+      "Ang": 0.5
+     },
+     "score": 205.51
+    },
+    "sciences-experimentales": {
+     "t": "FG + 0.5×M + 0.5×SP + 0.5×SVT + 0.5×F + 0.5×Ang",
+     "ex": {
+      "M": 0.5,
+      "SP": 0.5,
+      "SVT": 0.5,
+      "F": 0.5,
+      "Ang": 0.5
+     },
+     "score": 202.5
+    }
+   }
+  },
+  {
+   "id": "40801",
+   "inst": "Fac. Médecine Monastir",
+   "nom": "الطب",
+   "domain": "san",
+   "gov": "monastir",
+   "geo": false,
+   "by": {
+    "mathematiques": {
+     "t": "FG + 0.5×M + 0.5×SP + 0.5×SVT + 0.5×F + 0.5×Ang",
+     "ex": {
+      "M": 0.5,
+      "SP": 0.5,
+      "SVT": 0.5,
+      "F": 0.5,
+      "Ang": 0.5
+     },
+     "score": 201.39
+    },
+    "sciences-experimentales": {
+     "t": "FG + 0.5×M + 0.5×SP + 0.5×SVT + 0.5×F + 0.5×Ang",
+     "ex": {
+      "M": 0.5,
+      "SP": 0.5,
+      "SVT": 0.5,
+      "F": 0.5,
+      "Ang": 0.5
+     },
+     "score": 200.68
+    }
+   }
+  },
+  {
+   "id": "10201",
+   "inst": "FDSPT El Manar",
+   "nom": "القانون العام",
+   "domain": "dro",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "lettres": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 138.94
+    },
+    "mathematiques": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 143.54
+    },
+    "sciences-experimentales": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 147.25
+    },
+    "economie-gestion": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 124.22
+    },
+    "sciences-techniques": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 148.62
+    },
+    "sciences-informatique": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 140.53
+    },
+    "sport": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 146.97
+    }
+   }
+  },
+  {
+   "id": "10202",
+   "inst": "FDSPT El Manar",
+   "nom": "القانون الخاص",
+   "domain": "dro",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "lettres": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 140.07
+    },
+    "mathematiques": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 155.34
+    },
+    "sciences-experimentales": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 147.82
+    },
+    "economie-gestion": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 127.08
+    },
+    "sciences-techniques": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 144.69
+    },
+    "sciences-informatique": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 140.42
+    },
+    "sport": {
+     "t": "FG + AR + F",
+     "ex": {
+      "AR": 1.0,
+      "F": 1.0
+     },
+     "score": 167.07
+    }
+   }
+  },
+  {
+   "id": "10601",
+   "inst": "IPEIT Montfleury",
+   "nom": "رياضيات-فيزياء (MP)",
+   "domain": "ing",
+   "gov": "tunis",
+   "geo": false,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 167.8
+    },
+    "sciences-experimentales": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 169.39
+    },
+    "sciences-informatique": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 172.07
+    }
+   }
+  },
+  {
+   "id": "10602",
+   "inst": "IPEIEM El Manar",
+   "nom": "رياضيات-فيزياء (MP)",
+   "domain": "ing",
+   "gov": "tunis",
+   "geo": false,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 171.65
+    },
+    "sciences-experimentales": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 174.16
+    },
+    "sciences-informatique": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 176.29
+    }
+   }
+  },
+  {
+   "id": "10611",
+   "inst": "IPEIT Montfleury",
+   "nom": "فيزياء-كيمياء (PC)",
+   "domain": "ing",
+   "gov": "tunis",
+   "geo": false,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 149.49
+    },
+    "sciences-experimentales": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 156.92
+    }
+   }
+  },
+  {
+   "id": "10612",
+   "inst": "IPEIEM El Manar",
+   "nom": "فيزياء-كيمياء (PC)",
+   "domain": "ing",
+   "gov": "tunis",
+   "geo": false,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 149.1
+    },
+    "sciences-experimentales": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 155.8
+    }
+   }
+  },
+  {
+   "id": "10621",
+   "inst": "IPEIT Montfleury",
+   "nom": "تكنولوجيا (PT)",
+   "domain": "ing",
+   "gov": "tunis",
+   "geo": false,
+   "by": {
+    "sciences-techniques": {
+     "t": "FG + M + SP + TE",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0,
+      "TE": 1.0
+     },
+     "score": 158.93
+    }
+   }
+  },
+  {
+   "id": "10622",
+   "inst": "IPEIEM El Manar",
+   "nom": "تكنولوجيا (PT)",
+   "domain": "ing",
+   "gov": "tunis",
+   "geo": false,
+   "by": {
+    "sciences-techniques": {
+     "t": "FG + M + SP + TE",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0,
+      "TE": 1.0
+     },
+     "score": 159.43
+    }
+   }
+  },
+  {
+   "id": "10501",
+   "inst": "FST Tunis",
+   "nom": "الإجازة في الرياضيات",
+   "domain": "sci",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 111.78
+    },
+    "sciences-experimentales": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 121.65
+    },
+    "sciences-techniques": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 135.75
+    },
+    "sciences-informatique": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 125.92
+    }
+   }
+  },
+  {
+   "id": "10502",
+   "inst": "FST Tunis",
+   "nom": "الإجازة في الفيزياء",
+   "domain": "sci",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 105.77
+    },
+    "sciences-experimentales": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 109.16
+    },
+    "sciences-techniques": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 119.3
+    }
+   }
+  },
+  {
+   "id": "10514",
+   "inst": "FST Tunis",
+   "nom": "الإجازة في علوم الإعلامية",
+   "domain": "inf",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 176.96
+    },
+    "sciences-experimentales": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 170.72
+    },
+    "sciences-techniques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 164.08
+    },
+    "sciences-informatique": {
+     "t": "FG + M + ALGO",
+     "ex": {
+      "M": 1.0,
+      "ALGO": 1.0
+     },
+     "score": 167.26
+    }
+   }
+  },
+  {
+   "id": "10517",
+   "inst": "FST Tunis",
+   "nom": "الإجازة في هندسة نظم الإعلامية",
+   "domain": "inf",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 160.26
+    },
+    "sciences-experimentales": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 158.13
+    },
+    "sciences-techniques": {
+     "t": "FG + M + SP",
+     "ex": {
+      "M": 1.0,
+      "SP": 1.0
+     },
+     "score": 155.81
+    },
+    "sciences-informatique": {
+     "t": "FG + M + ALGO",
+     "ex": {
+      "M": 1.0,
+      "ALGO": 1.0
+     },
+     "score": 153.25
+    }
+   }
+  },
+  {
+   "id": "10701",
+   "inst": "ISET Radès",
+   "nom": "تكنولوجيا الإعلامية",
+   "domain": "inf",
+   "gov": "ben-arous",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 128.05
+    },
+    "sciences-experimentales": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 135.42
+    },
+    "economie-gestion": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 106.59
+    },
+    "sciences-techniques": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 123.51
+    },
+    "sciences-informatique": {
+     "t": "FG + ALGO",
+     "ex": {
+      "ALGO": 1.0
+     },
+     "score": 115.4
+    }
+   }
+  },
+  {
+   "id": "10702",
+   "inst": "ISET Charguia",
+   "nom": "تكنولوجيا الإعلامية",
+   "domain": "inf",
+   "gov": "ariana",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 140.42
+    },
+    "sciences-experimentales": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 144.84
+    },
+    "economie-gestion": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 110.22
+    },
+    "sciences-techniques": {
+     "t": "FG + M",
+     "ex": {
+      "M": 1.0
+     },
+     "score": 132.4
+    },
+    "sciences-informatique": {
+     "t": "FG + ALGO",
+     "ex": {
+      "ALGO": 1.0
+     },
+     "score": 126.94
+    }
+   }
+  },
+  {
+   "id": "10722",
+   "inst": "ISET Radès",
+   "nom": "الهندسة الكهربائية",
+   "domain": "ing",
+   "gov": "ben-arous",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 108.05
+    },
+    "sciences-experimentales": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 104.24
+    },
+    "sciences-techniques": {
+     "t": "FG + TE",
+     "ex": {
+      "TE": 1.0
+     },
+     "score": 109.75
+    },
+    "sciences-informatique": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 102.71
+    }
+   }
+  },
+  {
+   "id": "10744",
+   "inst": "ISET Radès",
+   "nom": "الهندسة الميكانيكية",
+   "domain": "ing",
+   "gov": "ben-arous",
+   "geo": true,
+   "by": {
+    "mathematiques": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 115.63
+    },
+    "sciences-experimentales": {
+     "t": "FG + SP",
+     "ex": {
+      "SP": 1.0
+     },
+     "score": 103.57
+    },
+    "sciences-techniques": {
+     "t": "FG + TE",
+     "ex": {
+      "TE": 1.0
+     },
+     "score": 108.4
+    }
+   }
+  },
+  {
+   "id": "10101",
+   "inst": "FSHST (Faculté du 9 Avril)",
+   "nom": "الإجازة في العربية",
+   "domain": "let",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "lettres": {
+     "t": "FG + AR",
+     "ex": {
+      "AR": 1.0
+     },
+     "score": 99.87
+    },
+    "sciences-experimentales": {
+     "t": "FG + AR",
+     "ex": {
+      "AR": 1.0
+     },
+     "score": 122.11
+    },
+    "economie-gestion": {
+     "t": "FG + AR",
+     "ex": {
+      "AR": 1.0
+     },
+     "score": 92.35
+    },
+    "sciences-informatique": {
+     "t": "FG + AR",
+     "ex": {
+      "AR": 1.0
+     },
+     "score": 117.42
+    }
+   }
+  },
+  {
+   "id": "10102",
+   "inst": "FSHST (Faculté du 9 Avril)",
+   "nom": "الإجازة في الإنجليزية",
+   "domain": "let",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "lettres": {
+     "t": "FG + ANG",
+     "ex": {
+      "Ang": 1.0
+     },
+     "score": 104.79
+    },
+    "mathematiques": {
+     "t": "FG + ANG",
+     "ex": {
+      "Ang": 1.0
+     },
+     "score": 136.07
+    },
+    "sciences-experimentales": {
+     "t": "FG + ANG",
+     "ex": {
+      "Ang": 1.0
+     },
+     "score": 124.25
+    },
+    "economie-gestion": {
+     "t": "FG + ANG",
+     "ex": {
+      "Ang": 1.0
+     },
+     "score": 81.2
+    },
+    "sciences-techniques": {
+     "t": "FG + ANG",
+     "ex": {
+      "Ang": 1.0
+     },
+     "score": 127.63
+    },
+    "sciences-informatique": {
+     "t": "FG + ANG",
+     "ex": {
+      "Ang": 1.0
+     },
+     "score": 131.53
+    },
+    "sport": {
+     "t": "FG + ANG",
+     "ex": {
+      "Ang": 1.0
+     },
+     "score": 147.63
+    }
+   }
+  },
+  {
+   "id": "10124",
+   "inst": "FSHST (Faculté du 9 Avril)",
+   "nom": "الإجازة في علم النفس",
+   "domain": "ens",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "lettres": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 120.77
+    },
+    "mathematiques": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 136.68
+    },
+    "sciences-experimentales": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 134.81
+    },
+    "economie-gestion": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 111.7
+    },
+    "sciences-techniques": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 134.62
+    },
+    "sciences-informatique": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 132.89
+    },
+    "sport": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 141.79
+    }
+   }
+  },
+  {
+   "id": "10125",
+   "inst": "FSHST (Faculté du 9 Avril)",
+   "nom": "الإجازة في علم الاجتماع",
+   "domain": "ens",
+   "gov": "tunis",
+   "geo": true,
+   "by": {
+    "lettres": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 105.62
+    },
+    "mathematiques": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 134.65
+    },
+    "sciences-experimentales": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 120.41
+    },
+    "economie-gestion": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 98.81
+    },
+    "sciences-techniques": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 122.42
+    },
+    "sciences-informatique": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 118.49
+    },
+    "sport": {
+     "t": "FG + PH",
+     "ex": {
+      "PH": 1.0
+     },
+     "score": 131.65
+    }
+   }
+  }
+ ],
+ "sections": [
+  {
+   "id": "lettres",
+   "nom": "الآداب",
+   "fg": {
+    "MG": 4,
+    "AR": 1.5,
+    "PH": 1.5,
+    "HG": 1,
+    "F": 1,
+    "Ang": 1
+   },
+   "subjects": [
+    "MG",
+    "AR",
+    "PH",
+    "HG",
+    "F",
+    "Ang"
+   ]
+  },
+  {
+   "id": "mathematiques",
+   "nom": "الرياضيات",
+   "fg": {
+    "MG": 4,
+    "M": 2,
+    "SP": 1.5,
+    "SVT": 0.5,
+    "F": 1,
+    "Ang": 1
+   },
+   "subjects": [
+    "MG",
+    "M",
+    "SP",
+    "SVT",
+    "F",
+    "Ang",
+    "AR",
+    "PH"
+   ]
+  },
+  {
+   "id": "sciences-experimentales",
+   "nom": "العلوم التجريبية",
+   "fg": {
+    "MG": 4,
+    "M": 1,
+    "SP": 1.5,
+    "SVT": 1.5,
+    "F": 1,
+    "Ang": 1
+   },
+   "subjects": [
+    "MG",
+    "M",
+    "SP",
+    "SVT",
+    "F",
+    "Ang",
+    "AR",
+    "PH"
+   ]
+  },
+  {
+   "id": "economie-gestion",
+   "nom": "اقتصاد وتصرف",
+   "fg": {
+    "MG": 4,
+    "Ec": 1.5,
+    "Ge": 1.5,
+    "M": 0.5,
+    "HG": 0.5,
+    "F": 1,
+    "Ang": 1
+   },
+   "subjects": [
+    "MG",
+    "Ec",
+    "Ge",
+    "M",
+    "HG",
+    "F",
+    "Ang",
+    "AR",
+    "PH"
+   ]
+  },
+  {
+   "id": "sciences-techniques",
+   "nom": "العلوم التقنية",
+   "fg": {
+    "MG": 4,
+    "TE": 1.5,
+    "M": 1.5,
+    "SP": 1,
+    "F": 1,
+    "Ang": 1
+   },
+   "subjects": [
+    "MG",
+    "TE",
+    "M",
+    "SP",
+    "F",
+    "Ang",
+    "AR",
+    "PH"
+   ]
+  },
+  {
+   "id": "sciences-informatique",
+   "nom": "علوم الإعلامية",
+   "fg": {
+    "MG": 4,
+    "M": 1.5,
+    "ALGO": 1.5,
+    "SP": 0.5,
+    "STI": 0.5,
+    "F": 1,
+    "Ang": 1
+   },
+   "subjects": [
+    "MG",
+    "M",
+    "ALGO",
+    "SP",
+    "STI",
+    "F",
+    "Ang",
+    "AR",
+    "PH"
+   ]
+  },
+  {
+   "id": "sport",
+   "nom": "الرياضة",
+   "fg": {
+    "MG": 4,
+    "SB": 1.5,
+    "SPS": 1,
+    "EP": 0.5,
+    "SP": 0.5,
+    "PH": 0.5,
+    "F": 1,
+    "Ang": 1
+   },
+   "subjects": [
+    "MG",
+    "SB",
+    "SPS",
+    "EP",
+    "SP",
+    "PH",
+    "F",
+    "Ang",
+    "AR"
+   ]
+  }
+ ],
+ "regions": [
+  {
+   "id": "tunis",
+   "nom": "تونس",
+   "group": "grand-tunis"
+  },
+  {
+   "id": "ariana",
+   "nom": "أريانة",
+   "group": "grand-tunis"
+  },
+  {
+   "id": "ben-arous",
+   "nom": "بن عروس",
+   "group": "grand-tunis"
+  },
+  {
+   "id": "manouba",
+   "nom": "منوبة",
+   "group": "grand-tunis"
+  },
+  {
+   "id": "nabeul",
+   "nom": "نابل",
+   "group": "nabeul"
+  },
+  {
+   "id": "zaghouan",
+   "nom": "زغوان",
+   "group": "zaghouan"
+  },
+  {
+   "id": "bizerte",
+   "nom": "بنزرت",
+   "group": "bizerte"
+  },
+  {
+   "id": "beja",
+   "nom": "باجة",
+   "group": "beja"
+  },
+  {
+   "id": "jendouba",
+   "nom": "جندوبة",
+   "group": "jendouba"
+  },
+  {
+   "id": "kef",
+   "nom": "الكاف",
+   "group": "kef"
+  },
+  {
+   "id": "siliana",
+   "nom": "سليانة",
+   "group": "siliana"
+  },
+  {
+   "id": "sousse",
+   "nom": "سوسة",
+   "group": "sousse"
+  },
+  {
+   "id": "monastir",
+   "nom": "المنستير",
+   "group": "monastir"
+  },
+  {
+   "id": "mahdia",
+   "nom": "المهدية",
+   "group": "mahdia"
+  },
+  {
+   "id": "sfax",
+   "nom": "صفاقس",
+   "group": "sfax"
+  },
+  {
+   "id": "kairouan",
+   "nom": "القيروان",
+   "group": "kairouan"
+  },
+  {
+   "id": "kasserine",
+   "nom": "القصرين",
+   "group": "kasserine"
+  },
+  {
+   "id": "sidi-bouzid",
+   "nom": "سيدي بوزيد",
+   "group": "sidi-bouzid"
+  },
+  {
+   "id": "gabes",
+   "nom": "قابس",
+   "group": "gabes"
+  },
+  {
+   "id": "medenine",
+   "nom": "مدنين",
+   "group": "medenine"
+  },
+  {
+   "id": "tataouine",
+   "nom": "تطاوين",
+   "group": "tataouine"
+  },
+  {
+   "id": "kebili",
+   "nom": "قبلي",
+   "group": "kebili"
+  },
+  {
+   "id": "tozeur",
+   "nom": "توزر",
+   "group": "tozeur"
+  },
+  {
+   "id": "gafsa",
+   "nom": "قفصة",
+   "group": "gafsa"
+  }
+ ],
+ "prepaSpecs": [
+  {
+   "id": "ept",
+   "school": "EPT",
+   "specialty": "",
+   "loc": "مدرسة بوليتقنية تونس (La Marsa)",
+   "domains": [
+    "inf",
+    "ele",
+    "ind"
+   ],
+   "by": {
+    "MP": {
+     "places": 20,
+     "first": null,
+     "last": 43
+    },
+    "PC": {
+     "places": 20,
+     "first": null,
+     "last": 32
+    },
+    "PT": {
+     "places": 10,
+     "first": null,
+     "last": 11
+    }
+   }
+  },
+  {
+   "id": "supcom",
+   "school": "SUP'COM",
+   "specialty": "",
+   "loc": "المدرسة العليا للاتصالات بتونس (أريانة)",
+   "domains": [
+    "ele",
+    "inf"
+   ],
+   "by": {
+    "MP": {
+     "places": 98,
+     "first": null,
+     "last": 169
+    },
+    "PC": {
+     "places": 44,
+     "first": null,
+     "last": 84
+    },
+    "PT": {
+     "places": 20,
+     "first": null,
+     "last": 32
+    }
+   }
+  },
+  {
+   "id": "ensi",
+   "school": "ENSI",
+   "specialty": "",
+   "loc": "المدرسة الوطنية لعلوم الإعلامية (منوبة)",
+   "domains": [
+    "inf"
+   ],
+   "by": {
+    "MP": {
+     "places": 150,
+     "first": null,
+     "last": 367
+    },
+    "PC": {
+     "places": 25,
+     "first": null,
+     "last": 89,
+     "est": true
+    },
+    "PT": {
+     "places": 25,
+     "first": null,
+     "last": 55,
+     "est": true
+    }
+   }
+  },
+  {
+   "id": "enit-techniques-avancees",
+   "school": "ENIT",
+   "specialty": "تقنيات متقدمة",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "ind"
+   ],
+   "by": {
+    "PC": {
+     "places": 2,
+     "first": 1,
+     "last": 3
+    },
+    "PT": {
+     "places": 1,
+     "first": null,
+     "last": 1
+    }
+   }
+  },
+  {
+   "id": "enit-modelisation-pour-l-indu",
+   "school": "ENIT",
+   "specialty": "النمذجة للصناعة والخدمات",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "ind",
+    "inf"
+   ],
+   "by": {
+    "MP": {
+     "places": 25,
+     "first": 41,
+     "last": 259
+    },
+    "PC": {
+     "places": 1,
+     "first": null,
+     "last": 82
+    },
+    "PT": {
+     "places": 1,
+     "first": null,
+     "last": 19
+    }
+   }
+  },
+  {
+   "id": "enit-informatique",
+   "school": "ENIT",
+   "specialty": "الإعلامية",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "inf"
+   ],
+   "by": {
+    "MP": {
+     "places": 32,
+     "first": 187,
+     "last": 442
+    },
+    "PC": {
+     "places": 10,
+     "first": 110,
+     "last": 127
+    },
+    "PT": {
+     "places": 9,
+     "first": 56,
+     "last": 98
+    }
+   }
+  },
+  {
+   "id": "enit-telecommunications",
+   "school": "ENIT",
+   "specialty": "الاتصالات",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "ele"
+   ],
+   "by": {
+    "MP": {
+     "places": 26,
+     "first": 249,
+     "last": 487
+    },
+    "PC": {
+     "places": 16,
+     "first": 105,
+     "last": 146
+    },
+    "PT": {
+     "places": 9,
+     "first": 36,
+     "last": 117
+    }
+   }
+  },
+  {
+   "id": "enit-genie-industriel",
+   "school": "ENIT",
+   "specialty": "الهندسة الصناعية",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "ind"
+   ],
+   "by": {
+    "MP": {
+     "places": 40,
+     "first": 217,
+     "last": 527
+    },
+    "PC": {
+     "places": 25,
+     "first": 62,
+     "last": 208
+    },
+    "PT": {
+     "places": 6,
+     "first": 34,
+     "last": 55
+    }
+   }
+  },
+  {
+   "id": "enit-genie-electrique",
+   "school": "ENIT",
+   "specialty": "الهندسة الكهربائية",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "ele"
+   ],
+   "by": {
+    "MP": {
+     "places": 39,
+     "first": 208,
+     "last": 781
+    },
+    "PC": {
+     "places": 12,
+     "first": 194,
+     "last": 289
+    },
+    "PT": {
+     "places": 17,
+     "first": 74,
+     "last": 175
+    }
+   }
+  },
+  {
+   "id": "enit-genie-mecanique",
+   "school": "ENIT",
+   "specialty": "الهندسة الميكانيكية",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "mec"
+   ],
+   "by": {
+    "MP": {
+     "places": 22,
+     "first": 71,
+     "last": 878
+    },
+    "PC": {
+     "places": 11,
+     "first": 77,
+     "last": 355
+    },
+    "PT": {
+     "places": 19,
+     "first": 64,
+     "last": 305
+    }
+   }
+  },
+  {
+   "id": "enit-genie-hydraulique-et-env",
+   "school": "ENIT",
+   "specialty": "الهندسة الهيدروليكية والبيئة",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "civ"
+   ],
+   "by": {
+    "MP": {
+     "places": 5,
+     "first": 1080,
+     "last": 1276
+    },
+    "PC": {
+     "places": 6,
+     "first": 479,
+     "last": 700
+    },
+    "PT": {
+     "places": 5,
+     "first": 498,
+     "last": 602
+    }
+   }
+  },
+  {
+   "id": "enit-genie-civil",
+   "school": "ENIT",
+   "specialty": "الهندسة المدنية",
+   "loc": "المدرسة الوطنية للمهندسين بتونس",
+   "domains": [
+    "civ"
+   ],
+   "by": {
+    "MP": {
+     "places": 22,
+     "first": 597,
+     "last": 1316
+    },
+    "PC": {
+     "places": 18,
+     "first": 590,
+     "last": 719
+    },
+    "PT": {
+     "places": 9,
+     "first": 176,
+     "last": 579
+    }
+   }
+  }
+ ],
+ "domaines": [
+  {
+   "id": "bac-inf",
+   "level": "bac",
+   "code": "inf",
+   "nom": "الإعلامية والرقمنة",
+   "desc": "تقرا البرمجة، قواعد البيانات، الشبكات والذكاء الاصطناعي. إجازة 3 سنوات، وبعدها تنجم تكمل ماستر ولا تدخل لمدرسة مهندسين.",
+   "metiers": "مطوّر، محلل بيانات، مهندس شبكات، خبير أمن سيبراني"
+  },
+  {
+   "id": "bac-ing",
+   "level": "bac",
+   "code": "ing",
+   "nom": "الهندسة (مدنية، ميكانيكية، كهربائية)",
+   "desc": "فما طريقان: سنتين تحضيريتين (MP / PC / PT) وبعدها مناظرة وطنية لمدارس المهندسين، ولا إجازة تطبيقية في الـISET باش تخدم تقني سامي.",
+   "metiers": "مهندس دراسات، صيانة، إنتاج، كهرباء، بناء"
+  },
+  {
+   "id": "bac-san",
+   "level": "bac",
+   "code": "san",
+   "nom": "الطب والصحة",
+   "desc": "دراسة طويلة (7 سنوات للطب العام) والتنافس فيها كبير على السكور، وهي من أعلى السكورات في الدليل.",
+   "metiers": "طبيب، جرّاح، باحث في الصحة"
+  },
+  {
+   "id": "bac-sci",
+   "level": "bac",
+   "code": "sci",
+   "nom": "العلوم الأساسية",
+   "desc": "رياضيات، فيزياء، كيمياء وعلوم الحياة. إجازة 3 سنوات تفتحلك الماستر والبحث والتدريس.",
+   "metiers": "باحث، أستاذ، محلل، مهندس عن طريق المناظرة"
+  },
+  {
+   "id": "bac-ges",
+   "level": "bac",
+   "code": "ges",
+   "nom": "التصرف والاقتصاد",
+   "desc": "محاسبة، مالية، تسويق وإدارة أعمال، وأغلب الشعب فيها اختصاصات تتختار بعد الجذع المشترك.",
+   "metiers": "محاسب، مراقب تصرف، مسؤول مالي، موارد بشرية"
+  },
+  {
+   "id": "bac-dro",
+   "level": "bac",
+   "code": "dro",
+   "nom": "الحقوق والعلوم السياسية",
+   "desc": "قانون عام وقانون خاص، مع إمكانية التخصص بعد الإجازة (جباية، أعمال، عقارات…).",
+   "metiers": "محامي، مستشار قانوني، إداري، قاضي (بمناظرة)"
+  },
+  {
+   "id": "bac-let",
+   "level": "bac",
+   "code": "let",
+   "nom": "الآداب واللغات والاتصال",
+   "desc": "عربية، إنجليزية، فرنسية، ترجمة وتدريس، وأحيانا اتصال وصحافة.",
+   "metiers": "أستاذ، مترجم، صحفي، مسؤول اتصال"
+  },
+  {
+   "id": "bac-art",
+   "level": "bac",
+   "code": "art",
+   "nom": "العمارة والفنون والتصميم",
+   "desc": "بعض الاختصاصات تطلب اختبار موهبة. ما عندناش معطيات للمجال هذا في الدليل اللي عندنا توّا.",
+   "metiers": "مصمم، مهندس معماري، فنان"
+  },
+  {
+   "id": "bac-ens",
+   "level": "bac",
+   "code": "ens",
+   "nom": "التربية والعلوم الاجتماعية",
+   "desc": "علم النفس، علم الاجتماع والتربية، ودراسة المجتمع والسلوك الإنساني.",
+   "metiers": "أخصائي نفساني، باحث اجتماعي، أستاذ"
+  },
+  {
+   "id": "prepa-inf",
+   "level": "prepa",
+   "code": "inf",
+   "nom": "هندسة الإعلامية والبيانات",
+   "desc": "مدارس: ENSI، SUP'COM وENIT (إعلامية). الخدمة في البرمجة، البيانات والذكاء الاصطناعي.",
+   "metiers": "مهندس برمجيات، عالم بيانات، مهندس ذكاء اصطناعي"
+  },
+  {
+   "id": "prepa-civ",
+   "level": "prepa",
+   "code": "civ",
+   "nom": "الهندسة المدنية",
+   "desc": "ENIT (مدنية وهيدروليكية وبيئة): بناء، طرقات، جسور وماء.",
+   "metiers": "مهندس بناء، دراسات هياكل، تسيير مشاريع"
+  },
+  {
+   "id": "prepa-ele",
+   "level": "prepa",
+   "code": "ele",
+   "nom": "الهندسة الكهربائية والاتصالات",
+   "desc": "ENIT (كهربائية واتصالات)، SUP'COM وEPT: الطاقة، الإلكترونيك والشبكات.",
+   "metiers": "مهندس اتصالات، كهرباء، طاقة متجددة"
+  },
+  {
+   "id": "prepa-mec",
+   "level": "prepa",
+   "code": "mec",
+   "nom": "الهندسة الميكانيكية",
+   "desc": "ENIT (ميكانيك): تصميم، صناعة وصيانة المنظومات الميكانيكية.",
+   "metiers": "مهندس ميكانيك، إنتاج، صيانة صناعية"
+  },
+  {
+   "id": "prepa-ind",
+   "level": "prepa",
+   "code": "ind",
+   "nom": "الهندسة الصناعية",
+   "desc": "ENIT (صناعية، النمذجة، تقنيات متقدمة) وEPT: تنظيم الإنتاج والجودة والنمذجة.",
+   "metiers": "مهندس صناعي، لوجستيك، جودة"
+  },
+  {
+   "id": "prepa-bio",
+   "level": "prepa",
+   "code": "bio",
+   "nom": "الهندسة الكيميائية والبيولوجية",
+   "desc": "ما عندناش معطيات للاختصاص هذا في دليل مدارس المهندسين المتوفر (EPT، SUP'COM، ENSI، ENIT).",
+   "metiers": "مهندس كيمياء، بيوتكنولوجيا"
+  }
+ ]
+}

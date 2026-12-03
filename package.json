@@ -1,0 +1,4 @@
+{"name":"khotwa-web","version":"1.0.0","private":true,
+ "scripts":{
+  "start":"npm --prefix backend install --no-audit --no-fund && npm --prefix backend start",
+  "api":"npm --prefix backend start"}}

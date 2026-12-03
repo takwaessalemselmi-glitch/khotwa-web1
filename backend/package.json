@@ -1,0 +1,4 @@
+{"name":"khotwa-backend","version":"1.0.0","private":true,
+ "description":"API simulée (json-server) qui sert aussi le dossier frontend",
+ "scripts":{"start":"json-server --watch db.json --port 3001 --static ../frontend"},
+ "devDependencies":{"json-server":"0.17.4"}}

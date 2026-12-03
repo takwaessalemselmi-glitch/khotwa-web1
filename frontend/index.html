@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>خطوة | منصة التوجيه الجامعي</title>
+</head>
+<body data-title="الرئيسية" data-sub="مرحبا بيك في فضاءك الجامعي المنظّم">
+<main>
+  <section class="hero-banner"><div class="hb-in">
+    <div class="hb-t"><span class="hchip" id="greet">مرحبا بيك 👋</span><h1>لقى طريقك من غير توتر.</h1><p>اعمل اختبار التوجيه، نظّم أوراقك الإدارية خطوة بخطوة، واستفد من نصائح طلبة عاشو التجربة قبلك.</p></div>
+    <a class="btn white" href="niveau.html" id="cta"><span>ابدا اختبار التوجيه</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+  </div></section>
+  <div id="levels-sec"><div class="sec-h" style="margin-bottom:16px"><h3>شنوة مستواك الدراسي؟</h3><span class="sub">اختار مرحلتك باش تلقى دليل مخصّص</span></div>
+  <div class="g3" id="levels">
+    <a class="card lvl" data-l="bac" href="niveau.html?l=bac"><div><span class="tile2">🎓</span><h4>الباك</h4><p class="muted">احسب السكور متاعك (FG) واعمل اختبار من 20 سؤال باش تعرف الشعب اللي تلائمك.</p></div><span class="more">استكشف الدليل ←</span></a>
+    <a class="card lvl" data-l="prepa" href="niveau.html?l=prepa"><div><span class="tile2">📖</span><h4>التحضيرية</h4><p class="muted">اختبار من 10 أسئلة باش تعرف نوع المهندس اللي يلائمك، ونصائح لإدارة الضغط والمراجعة.</p></div><span class="more">استكشف الدليل ←</span></a>
+    <a class="card lvl" data-l="licence" href="niveau.html?l=licence"><div><span class="tile2">💼</span><h4>الإجازة</h4><p class="muted">مناظرات على الملف، ماسترات، قراية في الخارج ومناظرات الأمن.</p></div><span class="more">استكشف الدليل ←</span></a>
+  </div></div>
+  <div class="g2 hidden" id="extra"><div id="urgent"></div><div id="tipc"></div></div>
+  <section class="card" id="test"><div class="ct"><span class="chip">🧠 اختبار الشخصية</span></div><h3 class="t">اختبار MBTI : اكتشف شخصيتك والمهن اللي تلائمك</h3><div id="qs" aria-live="polite" style="margin-top:12px"></div></section>
+</main>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

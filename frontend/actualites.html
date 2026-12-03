@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>الأخبار | خطوة</title>
+</head>
+<body data-title="الأخبار" data-sub="مواعيد المنح، المناظرات والفرص في تونس">
+<main>
+  <div class="page-h"><div><h2>أخبار وفرص جامعية 📰</h2><p class="sub" id="desc"></p></div></div>
+  <div class="pills" role="group" aria-label="الأصناف"><button class="pill-b" data-cat="all">الكل</button><button class="pill-b" data-cat="etranger">القراية في الخارج</button><button class="pill-b" data-cat="ingenieur">من الإجازة للهندسة</button><button class="pill-b" data-cat="securite">مناظرات الأمن</button><button class="pill-b" data-cat="urgent">عاجل 🚨</button></div>
+  <div class="filters" style="margin-top:-12px"><input type="search" id="q" placeholder="لوّج على عرض" aria-label="لوّج على عرض"><label><input type="checkbox" id="open"> العروض المفتوحة برك</label><label id="mine-w" class="hidden"><input type="checkbox" id="mine"> على قد مستواي</label></div>
+  <p id="msg" class="ok-msg" aria-live="polite" style="margin-top:-16px"></p>
+  <div id="list" class="g2"></div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/actualites.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>التسجيل | خطوة</title>
+</head>
+<body class="auth">
+<main class="auth-wrap"><div class="auth-card">
+  <div class="lg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1Q14.5 9.5 23 12Q14.5 14.5 12 23Q9.5 14.5 1 12Q9.5 9.5 12 1Z"/></svg></div><h1>خطوة</h1><p class="sub center">رفيقك في التوجيه والحياة الجامعية</p>
+  <div class="seg" role="group" aria-label="اختار شنوة تحب تعمل"><button data-w="inscription">تسجيل جديد</button><button data-w="connexion">الدخول</button></div>
+  <p class="muted center">من غير إيميل وشبكة اجتماعية: اسم مستخدم وكلمة سر يكفيو.</p>
+  <form id="f-inscription" novalidate>
+    <div class="f2"><div><label for="s-nom">اللقب</label><input type="text" id="s-nom" autocomplete="family-name"></div><div><label for="s-prenom">الإسم</label><input type="text" id="s-prenom" autocomplete="given-name"></div></div>
+    <div class="f2"><div><label for="s-age">العمر</label><input type="number" id="s-age" min="14" max="60"></div><div><label for="s-lvl">مستواك</label><select id="s-lvl"><option value="bac">الباك (حاصل جديد)</option><option value="prepa">التحضيرية (Prépa)</option><option value="licence">الإجازة (Licence)</option></select></div></div>
+    <div id="lv-box" style="margin-top:14px"></div>
+    <label for="s-pseudo">اسم المستخدم (حروف لاتينية)</label><input type="text" id="s-pseudo" autocomplete="username">
+    <label for="s-pw">كلمة السر (6 حروف على الأقل)</label><input type="password" id="s-pw" autocomplete="new-password">
+    <label for="s-pw2">أكّد كلمة السر</label><input type="password" id="s-pw2" autocomplete="new-password">
+    <p id="s-err" class="alert" aria-live="polite"></p>
+    <button class="btn full" type="submit" style="padding:14px;margin-top:8px">اعمل حسابي</button>
+  </form>
+  <section id="done" class="hidden"><h2 style="margin-top:18px">حسابك جاهز 🎉</h2><p class="sm" style="margin-top:6px">سجّل كود الاسترجاع هذا. باش يخدمك كان تنسى كلمة السر وتحب ترجّع حسابك، وما يظهرش مرة أخرى.</p><p class="code" id="code"></p><a class="btn full" href="dashboard.html">سجّلت الكود</a></section>
+  <form id="f-connexion" class="hidden" novalidate>
+    <label for="c-pseudo">اسم المستخدم</label><input type="text" id="c-pseudo" autocomplete="username">
+    <label for="c-pw">كلمة السر</label><input type="password" id="c-pw" autocomplete="current-password">
+    <p id="c-err" class="alert" aria-live="polite"></p>
+    <button class="btn full" type="submit" style="padding:14px;margin-top:8px">ادخل</button>
+  </form>
+  <p class="center" style="margin-top:20px"><a class="link" href="index.html">تصفّح من غير حساب ←</a></p>
+</div></main>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/orient.js"></script>
+<script src="js/fg.js"></script>
+<script src="js/inscription.js"></script>
+</body>
+</html>
